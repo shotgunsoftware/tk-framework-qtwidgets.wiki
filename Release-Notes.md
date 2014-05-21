@@ -7,9 +7,6 @@ questions about a particular release, don't hesitate to contact our support team
 Initial release.
 
 
-# v0.0.0
-Placeholder.
-
 
 
 
