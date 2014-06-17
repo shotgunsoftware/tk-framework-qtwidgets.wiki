@@ -1,4 +1,3 @@
-
 The QT Widgets Framework contains a collection of QT UI Related modules:
 
 - A delegates framework which makes it easy to build custom views inside QT's view classes. Typically
@@ -51,7 +50,7 @@ with the `ShotgunModel` but this is not a requirement.
 QT allows for customization of cell contents inside of its standard view classes through the use of so called
 *delegate* classes (see http://qt-project.org/doc/qt-4.8/model-view-programming.html#delegate-classes), 
 however this can be cumbersome and difficult to get right. In an attempt to simplify the process of 
-view customization, the Shotgun Utils framework contains classes for making it easy to plugin in standard `QWidgets`
+view customization, the Shotgun Qt Widgets framework contains classes for making it easy to plugin in standard `QWidgets`
 and use these as "brushes" when QT is drawing its views. You can then quickly produce UI in for example the QT designer,
 hook up the data exchange between your model class and the widget in a delegate and quickly have some nice custom 
 looking user interfaces! 
@@ -72,9 +71,9 @@ The following example shows some of the basic around using this delegate class w
 
 ```python
 
-# import the shotgun_model and view modules from the shotgun utils framework
+# import the shotgun_model and view modules from the corresponding frameworks
 shotgun_model = tank.platform.import_framework("tk-framework-shotgunutils", "shotgun_model")
-shotgun_view = tank.platform.import_framework("tk-framework-shotgunutils", "shotgun_view")
+shotgun_view = tank.platform.import_framework("tk-framework-qtwidgets", "shotgun_view")
 
 
 class ExampleDelegate(shotgun_view.WidgetDelegate):
@@ -346,7 +345,7 @@ to launch the help screen:
 
 # import the module - note that this is using the special
 # import_framework code so it won't work outside an app
-help_screen = sgtk.platform.import_framework("tk-framework-shotgunutils", "help_screen")
+help_screen = sgtk.platform.import_framework("tk-framework-qtwidgets", "help_screen")
 
 # generate pixmaps of the help screen resources we want to display
 help_pix = [ QtGui.QPixmap(":/res/help_1.png"), 
@@ -390,7 +389,7 @@ placed it on top of another widget, you can execute various methods to control i
 
 # import the module - note that this is using the special
 # import_framework code so it won't work outside an app
-overlay = sgtk.platform.import_framework("tk-framework-shotgunutils", "overlay_widget") 
+overlay = sgtk.platform.import_framework("tk-framework-qtwidgets", "overlay_widget") 
 
 # now inside your app constructor, create an overlay and parent it to something
 self._overlay = overlay.ShotgunOverlayWidget(my_widget)
