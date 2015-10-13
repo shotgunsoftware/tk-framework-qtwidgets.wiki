@@ -1,4 +1,4 @@
 The API Reference documentation for this Framework can be found here:
 
-http://shotgunsoftware.github.io/tk-framework-qtwidgets
+http://developer.shotgunsoftware.com/tk-framework-qtwidgets
 
