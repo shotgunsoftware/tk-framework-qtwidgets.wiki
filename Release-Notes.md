@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.2.0
+**2015-Nov-23**
+
+Updated to use v4.x.x of the Shotgun Utils framework.
+
 # v2.1.0
 **2015-Nov-10**
 
@@ -53,6 +58,8 @@ Fixed PyQt 4.6.2 compatibility issue
 
 # v1.0.0
 Initial release.
+
+
 
 
 
