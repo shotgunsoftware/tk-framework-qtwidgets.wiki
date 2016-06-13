@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.2
+**2016-Jun-13**
+
+Bug fix related to decorator application order for shotgun_fields' metaclass.
+
 # v2.3.1
 **2016-Jun-07**
 
