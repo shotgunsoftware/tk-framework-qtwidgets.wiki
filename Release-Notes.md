@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.4.1
+**2016-Aug-08**
+
+Adds attachments filtering mechanism and new note autoselection to the activity stream widget.
+
 # v2.4.0
 **2016-Aug-03**
 
