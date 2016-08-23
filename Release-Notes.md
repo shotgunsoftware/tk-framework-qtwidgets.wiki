@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.0
+**2016-Aug-23**
+
+Shotgun fields in the VersionDetailsWidget are now editable.
+
+*Details:*
+Once edited in the widget, those changes are sent to Shotgun and the fields are updated there. Along with this feature comes additional getters on shotgun_fields widgets.
+
 # v2.4.3
 **2016-Aug-12**
 
