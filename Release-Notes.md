@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.5.5
+**2016-Sep-13**
+
+Styling fixes and general debugging of editable fields in the VersionDetailsWidget.
+
+*Details:*
+
+As editable shotgun fields widgets are being used in RV for the first time, some styling tweaks were required. In addition, some bugs and performance issues were discovered during RV's QA process that necessitated a number of fixes and tweaks to various components within the framework.
+
 # v2.5.4
 **2016-Sep-12**
 
