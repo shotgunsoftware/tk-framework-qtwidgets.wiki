@@ -3,7 +3,7 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.9.10
+# v2.5.10
 **2016-Oct-07**
 
 Adds get_hyperlink_html utility function that defines standard hyperlink styling.
