@@ -3,6 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.0
+**2017-May-03**
+
+Added hierarchy completer and overlay spinner widget
+
+*Details:*
+
+- Adds hierarchical search completer, similar to the completer found in the Shotgun global media app. This completer searches along the structure defined by the hierarchy settings in Shotgun.
+- Adds ShotgunSpinningWidget, an extended version of the existing overlay widget.
+- Upgrades to require core 18.45 and sg utils 5.2.0 or greater.
+
+
 # v2.5.18
 **2017-Mar-15**
 
@@ -242,6 +254,8 @@ Fixed PyQt 4.6.2 compatibility issue
 
 # v1.0.0
 Initial release.
+
+
 
 
 
