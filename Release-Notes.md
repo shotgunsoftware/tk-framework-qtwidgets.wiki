@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.6.3
+**2017-Jun-15**
+
+Now uses internal QT screengrab logic on linux if imagemagick has not been set up.
+
 # v2.6.2
 **2017-May-16**
 
@@ -264,6 +269,8 @@ Fixed PyQt 4.6.2 compatibility issue
 
 # v1.0.0
 Initial release.
+
+
 
 
 
