@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.7.2
 **2018-Jan-18**
 
-Revisited `HierarchicalFilteringProxyModel` filtering implementation which now supports row deletions.
+Revisited `HierarchicalFilteringProxyModel` filtering implementation which now supports row deletions and missing documentation image added.
 
 # v2.7.1
 **2018-Jan-09**
