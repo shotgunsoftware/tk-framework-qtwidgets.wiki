@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.8.0
 **2018-Mar-27**
 
-The `ShotgunOverlayWidget` can now display HTML content.
+The ShotgunOverlayWidget can now display HTML content.
 
 # v2.7.3
 **2018-Mar-23**
