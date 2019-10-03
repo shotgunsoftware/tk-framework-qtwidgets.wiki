@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.8.4
+**2019-Oct-03**
+
+The context selector's my task drop down, now shows tasks assigned to a user's group as well as directly to the user.
+
 # v2.8.3
 **2019-Feb-27**
 
