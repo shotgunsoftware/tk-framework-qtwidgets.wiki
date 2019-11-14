@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.8.6
 **2019-Nov-14**
 
-Fixes an issue regarding updating the content of the activity stream.
+Fixes an issue when updating the content of the activity stream.
 
 # v2.8.5
 **2019-Oct-28**
