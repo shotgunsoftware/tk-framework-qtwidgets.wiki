@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.9.4
+**2020-Nov-16**
+
+Fixes an issue in the global search widget where matches with unicode characters in them would not appear.
+
 # v2.9.3
 **2020-Sep-14**
 
