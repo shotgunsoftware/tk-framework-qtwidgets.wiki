@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.10.1
 **2021-Oct-01**
 
-Add new widgets to display ShotGrid data, and for filtering functionality. Add new delegate to generically display both ShotGrid and non-ShotGrid data.
+Add new widgets to display and filter data. Include a generic new delegate to display ShotGrid and non-ShotGrid data.
 
 # v2.10.0
 **2021-Jun-02**
