@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v2.10.5
 **2022-August-31**
 
-Additional fixes and improvements as well as fixed various bugs.
+Additional improvements as well as fixed various bugs.
 
 *Details:*
 
