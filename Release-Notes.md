@@ -3,6 +3,18 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.10.5
+**2022-August-31**
+
+Additional fixes and improvements as well as fixed various bugs.
+
+*Details:*
+
+* Update the shotgun widget class to improve pixmap scaling
+* Add refresh icons and update filter icons in sg_qicons module
+* Minor bug fixes to filter module
+* Fix group selection in GroupedItemView
+
 # v2.10.4
 **2022-July-14**
 
