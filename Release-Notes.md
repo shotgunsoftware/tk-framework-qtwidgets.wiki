@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.10.6
+
+**2023-March-07**
+* Improve delegate handing of mouse mouse events
+* SearchWidget emit search changed signal on editing finished
+* Add new decorators module
+* Filtering Improvements
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.5...v2.10.6
+
 # v2.10.5
 **2022-August-31**
 
