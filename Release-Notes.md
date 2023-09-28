@@ -7,7 +7,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 **2023-Sep-28**
 * Improvements and fixes to the filtering component
-* Fix to ensure the user has the permission to see the note's author
+* Fix permission issue on the activity stream when user does not have read access on script
 * Developer documentation link updates
 * Fix to context selector to ensure the context has the entity name
 * Improvements to the delegates component
