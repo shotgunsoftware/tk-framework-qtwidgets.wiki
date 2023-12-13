@@ -8,7 +8,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 **2023-Dec-13**
 * Fixes sorting items in the filter menu.
-* Fixes displaying numeric filter widgets, where their value is numerical but display is a string representation.
+* Fixes bug in save/restore filter menu state.
 * Fixes a SyntaxError ocurring in older versions of Houdini and Nuke that still rely on Python2.
 
 
