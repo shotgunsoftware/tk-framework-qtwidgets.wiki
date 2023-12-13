@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+
+# v2.10.10
+
+**2023-Dec-13**
+* Fixes a SyntaxError ocurring in older versions of Houdini and Nuke that still rely on Python2.
+* Add sort_value property to FilterItemWidget class to allow widgets to be sorted by their actual value (not by display value).
+* Fixes displaying numeric filter widgets, where their value is numerical but display is a string representation.
+
+**Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.8...v2.10.9
+
 # v2.10.9
 
 **2023-Nov-29**
