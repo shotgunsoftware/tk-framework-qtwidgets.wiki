@@ -11,6 +11,7 @@ questions about a particular release, don't hesitate to contact our support team
 * Fixes bug in save/restore filter menu state.
 * Fixes a SyntaxError ocurring in older versions of Houdini and Nuke that still rely on Python2.
 
+**Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.9...v2.10.10
 
 # v2.10.9
 
