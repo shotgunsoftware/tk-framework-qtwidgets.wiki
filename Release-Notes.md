@@ -11,7 +11,6 @@ questions about a particular release, don't hesitate to contact our support team
 * Add sort_value property to FilterItemWidget class to allow widgets to be sorted by their actual value (not by display value).
 * Fixes displaying numeric filter widgets, where their value is numerical but display is a string representation.
 
-**Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.8...v2.10.9
 
 # v2.10.9
 
