@@ -3,14 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v2.10.11
+# v2.10.12
+**2024-Jan-22**
 
+* Fix forwarding signal to support both PySide2/6
+
+# v2.10.11
 **2024-Jan-22**
 
 * Fixes for filter menu.
 
 # v2.10.10
-
 **2023-Dec-13**
 * Fixes sorting items in the filter menu.
 * Fixes bug in save/restore filter menu state.
@@ -19,15 +22,14 @@ questions about a particular release, don't hesitate to contact our support team
 **Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.9...v2.10.10
 
 # v2.10.9
-
 **2023-Nov-29**
 * Add support for SG entities in the filtering search bar
 
 **Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.8...v2.10.9
 
 # v2.10.8
-
 **2023-Sep-28**
+
 * Improvements and fixes to the filtering component
 * Fix permission issue on the activity stream when user does not have read access on script
 * Developer documentation link updates
@@ -37,15 +39,15 @@ questions about a particular release, don't hesitate to contact our support team
 **Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.7...v2.10.8
 
 # v2.10.7
-
 **2023-Jul-06**
+
 * Fix thumbnail view for PySide6
 
 **Full Changelog**: https://github.com/shotgunsoftware/tk-framework-qtwidgets/compare/v2.10.6...v2.10.7
 
 # v2.10.6
-
 **2023-March-07**
+
 * Improve delegate handing of mouse mouse events
 * SearchWidget emit search changed signal on editing finished
 * Add new decorators module
