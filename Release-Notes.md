@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.12.2
+**2024-Jun-20**
+
+PySide and Qt4 code cleanup.
+
 # v2.12.1
 **2024-May-27**
 
