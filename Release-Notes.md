@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.12.3
+**2024-Aug-13**
+
+- Update required tk-framework-shotgunutils version
+- Improve note input widget UI
+- Update README: ShotGrid to Flow Production Tracking (Thanks to @sungbinlee)
+
 # v2.12.2
 **2024-Jun-20**
 
