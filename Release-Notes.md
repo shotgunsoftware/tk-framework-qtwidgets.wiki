@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v2.12.4
+**2024-Sep-9**
+
+- first phase python2 dropping
+- new build resources yml
+- Don't use ensure_str to prevent crashing
+
+
 # v2.12.3
 **2024-Aug-13**
 
